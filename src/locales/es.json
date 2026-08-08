@@ -21,6 +21,14 @@
         "accomplishments": "Logros",
         "jobs": [
             {
+                "startDate": "Junio 2026",
+                "iconName": "mdiBedKing",
+                "title": "mroads - Marriott International",
+                "description": "Nueva incorporación al equipo de Comercio (Booking).",
+                "achievements": [
+                ]
+            },
+            {
                 "startDate": "Septiembre 2024",
                 "endDate": "Enero 2026",
                 "iconName": "mdiFerry",
@@ -241,12 +249,16 @@
         "talks": "Charlas técnicas",
         "coursesList": [
             {
+                "name": "Building Industry-Level Kotlin Backends With Spring Boot - PL Coding",
+                "url": "https://www.linkedin.com/posts/activity-7488639561468928000-M2FM"
+            },
+            {
                 "name": "Cursos y talleres en Platzi",
                 "url": "https://platzi.com/p/andreandyp/"
             },
             {
-                "name": "Laboratorios en Qwiklabs de Google Cloud Platform",
-                "url": "https://www.qwiklabs.com/public_profiles/4045c116-84b2-4881-9bbc-c3d64deb0f73"
+                "name": "Laboratorios en Google Skills de Google Cloud Platform",
+                "url": "https://www.skills.google/public_profiles/4045c116-84b2-4881-9bbc-c3d64deb0f73"
             },
             {
                 "name": "Corrutinas y Flows de Kotlin para el desarrollo de Android (en inglés)",

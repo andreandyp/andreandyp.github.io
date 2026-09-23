@@ -24,8 +24,10 @@
                 "startDate": "Junio 2026",
                 "iconName": "mdiBedKing",
                 "title": "mroads - Marriott International",
-                "description": "Nueva incorporación al equipo de Comercio (Booking).",
+                "description": "Nueva incorporación al equipo de Comercio (Booking) de la aplicación Marriott Bonvoy, utilizada por los viajeros internacionales para reservar estadías en hoteles de la cadena Marriott.",
                 "achievements": [
+                    "Diseñé y entregué características claves para el equipo de Comercio (Booking) utilizando Kotlin, Jetpack Compose, y arquitectura MVI.",
+                    "Aceleré los ciclos de desarrollo empleando flujos de trabajo asistidos por IA (Cursor)."
                 ]
             },
             {

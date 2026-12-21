@@ -30,7 +30,7 @@
     "eslint-plugin-vue-pug": "^0.6.2",
     "pug": "^3.0.4",
     "roboto-fontface": "^0.10.0",
-    "typescript": "~7.1.2",
+    "typescript": "~6.0.3",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.4.4",
     "vite-plugin-vuetify": "^2.1.3",
